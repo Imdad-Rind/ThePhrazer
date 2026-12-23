@@ -28,7 +28,7 @@ Works on every plan, including Free. Code execution has to be on in Settings > C
 
 1. Download the ones you want: [hook.zip](https://github.com/Imdad-Rind/ThePhrazer/raw/main/downloads/hook.zip), [roast.zip](https://github.com/Imdad-Rind/ThePhrazer/raw/main/downloads/roast.zip), [phraze.zip](https://github.com/Imdad-Rind/ThePhrazer/raw/main/downloads/phraze.zip). Do not unzip them.
 2. In Claude, open **Plugins**, then **Add**, then **Upload plugin**, and pick the file. If your sidebar says **Customize** instead, go to Customize > Skills > **+** > Create skill > Upload a skill.
-3. Ask in plain words: "Give me hooks for a video about my first marathon", or "Roast this hook: ...".
+3. Start a new chat and type `/roast Hey guys, welcome back to my channel`, or just ask: "Give me hooks for a video about my first marathon".
 
 ### Any AI chat
 
@@ -74,7 +74,7 @@ Every style works with `/hook` and `/phraze`. Here is what `/phraze home` gives 
 | `more like 3` | Five variations on number 3 |
 | `/roast <your line>` | A score, an honest verdict, and a better version |
 
-The commands above are for Claude Code. Plain requests work everywhere, and so do other languages. If another plugin uses the same command names, add the prefix, as in `/thephrazer:hook`.
+These commands work in the Claude app and Claude Code. Plain requests and other languages work too. In Claude Code, if another plugin uses the same command names, add the prefix, as in `/thephrazer:hook`.
 
 ## Good to know
 
