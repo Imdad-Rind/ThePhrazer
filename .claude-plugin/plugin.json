@@ -1,0 +1,10 @@
+{
+  "name": "thephrazer",
+  "description": "Five video hooks from an idea, five phrases from a word, or an honest roast of your own line.",
+  "author": {
+    "name": "Imdad-Rind",
+    "url": "https://github.com/Imdad-Rind"
+  },
+  "repository": "https://github.com/Imdad-Rind/ThePhrazer",
+  "license": "MIT"
+}
