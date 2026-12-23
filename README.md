@@ -1,36 +1,22 @@
 # ThePhrazer
 
+![A yellow notepad. The typed line "Hey guys, welcome back to my channel" is crossed out in red and marked 3/10. Handwritten below it: "Your gym bag's been by the door since January. Still zipped."](assets/banner.png)
+
 **Give it a video idea, get five openings. Give it your own hook, get roasted. Give it a word, get five phrases.** Three small Claude skills that skip the clichés.
 
 [Use it in the Claude app](#claude-app) · [Install in Claude Code](#claude-code) · [Just copy and paste](COPY-PASTE.md)
 
-```
-/hook why most people quit the gym
-```
+![Demo. Typing /hook why most people quit the gym gives five handwritten hooks. Typing /roast Hey guys, welcome back to my channel gives 3/10 and the verdict: "Welcome back" is a bold thing to say to someone who has never been here and is already leaving.](assets/demo.gif)
 
-> **"Your gym bag's been by the door since January. Still zipped."** *poetic*
-> - On screen: Day one, again
-> - First shot: A packed gym bag on the floor as someone's feet step around it.
+*Real output, redrawn on paper.*
+
+Every short hook also comes ready to film:
 
 > **"If motivation worked, would there be a free treadmill right now?"** *marketing*
 > - On screen: So what does work?
 > - First shot: A slow walk past a row of empty treadmills.
 
-*Two of the five it gave.*
-
-```
-/roast Hey guys, welcome back to my channel
-```
-
-> **3/10.** "Welcome back" is a bold thing to say to someone who has never been here and is already leaving.
-
-```
-/roast You won't believe what happened next
-```
-
-> **2/10.** Next after what? You've kept the second half of a story and lost the first, and you're right, I won't believe it, because I have no idea what "it" is.
-
-*Every roast also says why, and gives you a better version unless yours is already a 9 or 10.*
+And every roast says why, with a better version unless yours is already a 9 or 10.
 
 ## Install
 
