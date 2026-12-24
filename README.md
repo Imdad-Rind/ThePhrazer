@@ -1,14 +1,16 @@
 # ThePhrazer
 
-![A yellow notepad. The typed line "Hey guys, welcome back to my channel" is crossed out in red and marked 3/10. Handwritten below it: "Your gym bag's been by the door since January. Still zipped."](assets/banner.png)
+![A yellow notepad. The typed line "Hey guys, welcome back to my channel" is crossed out in red and marked 2/10. Handwritten below it: "Your gym bag's been by the door since January. Still zipped."](assets/banner.png)
 
-**Give it a video idea, get five openings. Give it your own hook, get roasted. Give it a word, get five phrases.** Three small Claude skills that skip the clichés.
+**Give it a video idea or your whole script, get five openings. Give it your own hook, get roasted. Give it a word, get five phrases.** Three small Claude skills that skip the clichés.
 
 [Use it in the Claude app](#claude-app) · [Install in Claude Code](#claude-code) · [Just copy and paste](COPY-PASTE.md)
 
-![Demo. Typing /hook why most people quit the gym gives five handwritten hooks. Typing /roast Hey guys, welcome back to my channel gives 3/10 and the verdict: "Welcome back" is a bold thing to say to someone who has never been here and is already leaving.](assets/demo.gif)
+![Demo. Typing /hook why most people quit the gym short best gives five handwritten hooks. Typing /roast Hey guys, welcome back to my channel gives 2/10 and the verdict: "Welcome back" to what? This could open a cooking video, a car review or a hostage negotiation.](assets/demo.gif)
 
 *Real output, redrawn on paper.*
+
+Not sure what to type? Just `/hook`. It asks for your topic or script, short or long, and a style, or you say "go" and it picks.
 
 Every short hook also comes ready to film:
 
@@ -58,15 +60,17 @@ Every style works with `/hook` and `/phraze`. Here is what `/phraze home` gives 
 | `hopeless` | The address still gets mail. The house is gone. |
 | `experienced` | Fresh paint is cheap. Ask what it's covering. |
 | `everyday` | Come in, ignore the mess, shoes off. |
-| `best` | Writes in all of them and keeps the five strongest. The default. |
+| `best` | Writes in all of them and keeps the five strongest. |
+| `mine` | You. Paste a script or a few lines you wrote, and it matches your voice. |
 
 ## Use
 
 | Type | Get |
 |---|---|
-| `/hook <idea>` | Five short-form hooks, each with on-screen text and a first shot |
-| `/hook <idea> long` | Five YouTube openings, 15 to 30 seconds, each with a title |
-| `/hook <idea> short sad` | A length and a style together |
+| `/hook` | It asks what it needs, then gives you five hooks |
+| `/hook <topic> short best` | Five short hooks straight away, each with on-screen text and a first shot |
+| `/hook <topic> long sad` | Five YouTube openings, 15 to 30 seconds, each with a title |
+| `/hook` and your whole script | Five hooks built on the strongest moments in it |
 | `fix my hook: <your hook>` | Why it is weak, and five better ones |
 | `/phraze <word>` | Five phrases in mixed styles |
 | `/phraze <word> poetic` | Five phrases in one style |

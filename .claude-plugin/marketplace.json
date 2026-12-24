@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "thephrazer",
-      "description": "Five video hooks from an idea, five phrases from a word, or an honest roast of your own line.",
+      "description": "Five video hooks from a topic or script, five phrases from a word, or an honest roast of your own line.",
       "source": "./"
     }
   ]

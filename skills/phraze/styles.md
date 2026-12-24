@@ -9,7 +9,8 @@ A line that would fit equally well under another style is in the wrong style.
 - **hopeless**: the door is already shut. Flat, quiet, and certain, with no silver lining. It is about a situation, never the reader's worth, and never presents self-harm as an answer.
 - **experienced**: someone who has done this for years and paid for the lesson. Calm, specific, a little dry. Never claim credentials or a history the user has not given.
 - **everyday**: something a person would really say aloud to a friend. Plain words, contractions, a little attitude.
-- **best**: draft in every style above, then keep the five strongest lines whatever their style. Label each. Several may share a style if they earned it.
+- **best**: draft in every style above, then keep the five strongest lines whatever their style. Label each with its own style name, never "best". Do not hand out one per style: if three of the best are everyday, keep all three.
+- **mine**: sound like the user. Study their script or sample lines for word choice, sentence length, humour, and what they never say, then write as they would on a good day. Take the voice, not the content: never reuse the sample's story, people, details, or exact phrases unless that is the subject. Do not exaggerate their habits or copy their mistakes. With nothing of theirs to go on, ask them to paste two or three lines they wrote.
 
 Accept close matches and misspellings: poem = poetic, adventure = adventurous, expert = experienced, "best of the best" = best. If the last word is clearly a style that is not listed, such as funny, write in that style.
 

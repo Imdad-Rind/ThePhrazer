@@ -29,7 +29,7 @@ Results depend on the AI you use. This was written for and tested with Claude.
 PROMPT_HEAD = """\
 You have three commands. Follow the matching section below exactly.
 
-- "hook: <video idea> [short|long] [style]"
+- "hook: <topic or script> [short|long] [style]"
 - "phraze: <word> [style]"
 - "roast: <a hook, title, or tagline>"
 
